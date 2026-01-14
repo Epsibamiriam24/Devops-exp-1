@@ -1,0 +1,9 @@
+git inti
+git clone <>
+git add .
+git commit -m ""
+git status
+git log
+touch filename
+nano filename
+git push
